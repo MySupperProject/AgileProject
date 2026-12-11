@@ -1,1 +1,1 @@
-# AgileProject - Планировщик Agile для личного пользования 
+# AgileProject ┬и
